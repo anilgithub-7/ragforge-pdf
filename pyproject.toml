@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "ragforge-pdf"
-version = "0.2.0"
+version = "0.2.1"
 description = "One-line PDF extraction, Markdown formatting, recursive splitting, and SentenceTransformer embeddings."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
 authors = [
-  { name = "Anil" }
+  { name = "Anil Thapa" }
 ]
 keywords = ["rag", "pdf", "embeddings", "markdown", "sentence-transformers", "chunking"]
 classifiers = [
@@ -28,6 +28,11 @@ dependencies = [
     "langchain-text-splitters>=0.3.0",
     "sentence-transformers>=3.0.0"
 ]
+
+[project.urls]
+Homepage = "https://github.com/anilgithub-7/ragforge-pdf"
+Repository = "https://github.com/anilgithub-7/ragforge-pdf"
+Issues = "https://github.com/anilgithub-7/ragforge-pdf/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/ragforge_pdf"]
